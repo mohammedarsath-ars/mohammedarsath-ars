@@ -1,6 +1,6 @@
 # Hey, I'm Mohammed Arsath
 
-**B.Tech CSE ’29 @ Saveetha School of Engineering (SIMATS), Chennai · Systems & Security Engineering**
+**B.Tech CSE @ Saveetha School of Engineering (SIMATS), Chennai · Systems & Security Engineering**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mohammed--arsath.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mohammed-arsath.vercel.app/)
 [![Resume](https://img.shields.io/badge/Resume-View_CV-18181b?style=for-the-badge&logo=read-the-docs&logoColor=white)](https://mohammed-arsath.vercel.app/resume)
@@ -11,7 +11,7 @@
 
 ### About
 
-B.Tech Computer Science & Engineering undergraduate (2025–2029) at SIMATS Chennai (also published as **Mohammed Arsath M**). I build low-latency desktop and mobile tools alongside hands-on offensive and defensive security work — focused on zero-telemetry, local-first software.
+B.Tech Computer Science & Engineering undergraduate at SIMATS Chennai (also published as **Mohammed Arsath M**). I build low-latency desktop and mobile tools alongside hands-on offensive and defensive security work — focused on zero-telemetry, local-first software.
 
 ### Selected Builds
 
